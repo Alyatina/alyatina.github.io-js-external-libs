@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>jQuery</title>
+  <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+  
+  <style>
+  #dragBox, #resizeBox {
+    width: 120px;
+    height: 120px;
+    background-color: #fff;
+    border: 1px solid #a5a5a5;
+    margin: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    cursor: move;
+    color: #000;
+  }
+  #colorBox {
+    width: 200px;
+    height: 100px;
+    background-color: #ffffff;
+    border: 1px solid #d4d4d4;
+    margin: 10px 0;
+    padding: 10px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #000;
+  }
+  #singleSlider {
+    width: 450px;
+    margin: 20px 0;
+  }
+  </style>
+</head>
+<body>
+  <!-- Draggable -->
+  <div id="dragBox">Draggable</div>
+  <!-- Resizable -->
+  <div id="resizeBox">Resizable</div>
+  <!-- Dialog -->
+  <div id="dialogBox" title="Basic dialog">
+    <p>This is the default dialog which is useful for displaying information. The dialog window can be moved, resized and closed with the 'x' icon.</p>
+  </div>
+  <!-- Color Animation -->
+  <div id="colorBox">Etiam libero neque, luctus a, eleifend nec, semper at, lorem. Sed pede. Nulla lorem metus, adipiscing ut, luctus sed, hendrerit vitae, mi.</div>
+  <button id="toggleBtn">Toggle Effect</button>
+  <!-- Slider -->
+  <div id="singleSlider"></div>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+  <script defer src="script.js"></script>
+</body>
+</html>
